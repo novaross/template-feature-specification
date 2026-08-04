@@ -7,4 +7,6 @@ Perfectly suitable for work with coding agents and SDD.
 - [Feature specification template.md](feature-specification-template.md)
 - [Article in Medium](https://medium.com/@novaross/yet-another-feature-specification-template-2e9407b643a7)
 
-Ruslan Spivak
+
+Ruslan Spivak  
+[www.rspdev.com](https://www.rspdev.com/)
